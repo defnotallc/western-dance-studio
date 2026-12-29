@@ -1,3 +1,6 @@
+> [!CAUTION]
+> **Never edit this repository.** This is the retired copy. Always consult the newer sibling directory `../WesternDanceStudio/` first. Make all changes in [WesternDanceStudio](https://github.com/defnotallc/WesternDanceStudio). Keep this copy for historical reference only.
+
 # Western Dance Studio
 
 ## Apple Developer
